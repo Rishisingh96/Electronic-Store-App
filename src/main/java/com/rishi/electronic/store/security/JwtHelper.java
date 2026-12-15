@@ -24,7 +24,7 @@ public class JwtHelper {
     public static final long TOKEN_VALIDITY = 5 * 60 * 60 * 1000;
 
     // 2. Secret key (now converted to SecretKey using Keys.hmacShaKeyFor)
-    public static final String SECRET = "rishisinghhowareyouwhatareyoudoingherewhathappendmydarrishijkfasjfkajfaksfjdklererjkjsadkfjklajskljfldkjfkjaklfdj";
+    public static final String SECRET = System.getenv("JWT_SECRET");
     private static final SecretKey SECRET_KEY = Keys.hmacShaKeyFor(SECRET.getBytes());
 
     // Retrieve username from JWT token
@@ -87,7 +87,7 @@ public class JwtHelper {
     public static final long TOKEN_VALIDITY = 5*60*60*1000;
 
     //2.secret key
-    public static final String SECRET_KEY = "rishisinghhowareyouwhatareyoudoingherewhathappendmydarrishijkfasjfkajfaksfjdklererjkjsadkfjklajskljfldkjfkjaklfdj";
+    public static final String SECRET_KEY = System.getenv("JWT_SECRET");
 
 
     //retrieve username from jwt token
